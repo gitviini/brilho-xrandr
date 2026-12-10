@@ -1,0 +1,6 @@
+{
+    "uuid": "brilho-xrandr@gabriel",
+    "name": "Brilho (xrandr)",
+    "description": "Controla o brilho de cada monitor via xrandr",
+    "max-instances": 1
+}
